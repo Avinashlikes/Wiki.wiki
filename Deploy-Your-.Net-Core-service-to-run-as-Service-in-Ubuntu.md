@@ -24,7 +24,7 @@
 
 ```
 
-> Step 8 : > [Unit] Contains service description 
+> Step 8 : [Unit] Contains service description 
 
 ```
    [Unit]
@@ -39,7 +39,7 @@
    ExecStart=/usr/bin/dotnet /opt/ServiceFolder/service.dll
    Restart=always
 
-
-> Note: We need dotnet command to lunch application, and its path, you can find by using ```which dotnet``` from terminal 
+ Note: We need dotnet command to lunch application, and its path, you can 
+       find by using [which dotnet] from terminal.
 
 ```
