@@ -43,3 +43,15 @@
        find by using [which dotnet] from terminal.
 
 ```
+
+> Step 9: [Install] where to install
+```
+    [Install]
+    WantedBy=default.target
+
+ Note: The dictation processor doesn't have any special need here, so you can just specify the default target.
+
+```
+
+
+
