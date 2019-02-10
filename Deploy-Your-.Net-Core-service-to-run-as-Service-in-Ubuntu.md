@@ -54,7 +54,30 @@
 ```
 > Step 10 : Save it into  ```/etc/systemd/system folder with proper name : such as myservice-processor.service```
 
-> Step 11 : You can now use ```systemd ``` to control your service.
+> Step 11 : You can now use ``` systemd ```  to control your service.
 
+> Step 12 : > List of systemd command
+```
+  1) systemctl status myservice-processor
+  2) q - to quit from command
+  3) sudo systemctl start myservice-processor
+  4) sudo systemctl status myservice-processor
 
+```
+> Step 13 : Lets give the ``` journalctl ``` command a try. use the -u switch to pass it the name of our unit e.g: 
+ ``` myservice-processor ```, and use the -f switch to follow the journal live.
 
+```
+ sudo journalctl -u myservice-processor -f 
+
+```
+
+> Step 14 : Now, since you defined in the service file, how the service would start on boot, but it won't actually do so until you ``` enable systemctl ``` for this unit
+```
+sudo systemctl enable myservice-processor
+
+Note: you notice that enabling creates a symlink. By doing so,``` systemd ```  hooks the myservice-processor into the system init.
+
+```
+
+> Step 15 :  Now if we restart our machine , and check the service status again the ``` myservice-processor ``` is already running.
