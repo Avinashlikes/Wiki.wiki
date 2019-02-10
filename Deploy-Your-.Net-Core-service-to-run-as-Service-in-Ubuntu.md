@@ -32,7 +32,7 @@
 
 ```
 
-Step 9 : > [Service] Contains steps to execute service 
+> Step 9 : [Service] Contains steps to execute service 
 
 ```
    [Service]
