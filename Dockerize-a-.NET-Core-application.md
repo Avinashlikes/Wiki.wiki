@@ -25,7 +25,7 @@ ENTRYPOINT ["dotnet", "aspnetapp.dll"]
 
 ```
 
-> Step 3: To make your build context as small as possible add a .dockerignore file to your project folder and copy the following into it.
+> Step 3 : To make your build context as small as possible add a .dockerignore file to your project folder and copy the following into it.
 
 ```
 bin\
@@ -33,7 +33,7 @@ obj\
 
 ```
 
-> Step 4: Build and run the Docker image. Open a command prompt and navigate to your project folder.Use the following commands to build and run your Docker image:
+> Step 4 : Build and run the Docker image. Open a command prompt and navigate to your project folder.Use the following commands to build and run your Docker image:
 
 ```
 $ docker build -t aspnetapp .
