@@ -44,7 +44,7 @@
 
 ```
 
-> Step 9: [Install] where to install
+> Step 9 : [Install] where to install
 ```
     [Install]
     WantedBy=default.target
@@ -52,6 +52,9 @@
  Note: The dictation processor doesn't have any special need here, so you can just specify the default target.
 
 ```
+> Step 10 : Save it into  ```/etc/systemd/system folder with proper name : such as myservice-processor.service```
+
+> Step 11 : You can now use ```systemd ``` to control your service.
 
 
 
