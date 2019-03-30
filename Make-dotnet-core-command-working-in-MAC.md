@@ -1,3 +1,3 @@
-Dotnet core make working in MAC :
+> Dotnet core make working in MAC :
 
-export PATH=/usr/local/share/dotnet:$PATH
+```export PATH=/usr/local/share/dotnet:$PATH```
