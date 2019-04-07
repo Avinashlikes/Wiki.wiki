@@ -4,3 +4,5 @@
 
 * Find two array is having duplicate number
 
+* Remove duplicates from unsorted array
+
