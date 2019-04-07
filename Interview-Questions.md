@@ -6,3 +6,5 @@
 
 * Remove duplicates from unsorted array
 
+* Sort elements by frequency
+
