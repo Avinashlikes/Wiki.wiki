@@ -1,4 +1,4 @@
-| The Twelve-Factor App
+###  The Twelve-Factor App
 
 1. Codebase
 >One codebase tracked in revision control, many deploys
