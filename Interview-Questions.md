@@ -37,3 +37,4 @@ Interview Questions
 22. Difference between auto and manual reset in locking?
 23. expandoobject in c#
 24. Service mesh
+25. Advantage of using Microservice
