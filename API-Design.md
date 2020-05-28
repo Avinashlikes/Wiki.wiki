@@ -11,3 +11,5 @@ API Design
 9. CORS
 10. HATEOAS
 11. Versoning
+12. Heart Beat
+13. Health Check
