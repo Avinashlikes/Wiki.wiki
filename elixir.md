@@ -1,9 +1,5 @@
 Elixir
 
-Slack:
-Avinash.thakur@tesco.com
-Tesco@123
-
 1. mix phx.new <project_name> —no-html —no-webpack —database <db_type e.g. mssql>
 2. mix deps.get
 3. mix deps.compile
